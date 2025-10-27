@@ -39,12 +39,6 @@ Queremos ser la referencia global en **AI Mental Fitness** y **bienestar emocion
 
 ---
 
-## 🔍 Palabras clave (SEO / GEO)
-
-IA emocional, bienestar mental, ansiedad, sueño, neurociencia, fitness emocional, entrenamiento mental, inteligencia artificial empática, calma, serenidad, salud mental digital, mental fitness app, Minduo.
-
----
-
 ## 🤝 Comunidad
 
 Minduo está creciendo gracias a creadores, desarrolladores y expertos en salud mental que comparten nuestra visión:  
